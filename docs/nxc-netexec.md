@@ -6,11 +6,7 @@ TableOfContents: true
 tags:
 - factive directory
 ---
-
-
 # Nxc
-
-
 
 Generate the krb5.conf file:
 
@@ -101,8 +97,28 @@ nxc mssql 10.129.29.125 --port 6520 -u sqlsvc -p "TI0LKcfHzZw1Vv"  -M exec_on_li
 ```
 
 
+## To avoid printing password in console
 
+Edit the ~/.nxc/nxc.conf. Add * or whatever you want in audit_mode:
 
+```
+audit_mode = *
+```
+
+Also use a variable:
+
+```
+read -s $PASS
+# Enter password below
+```
+
+Then, use:
+
+```
+nxc smb $IP -u "lala" -p $PASS
+```
+
+Output will show * as password.User
 
 ## NTLM relay
 

